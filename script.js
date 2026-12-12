@@ -3,6 +3,14 @@
   "use strict";
   const translations = {
     de: {
+zgComicLabel:"3D-COMICSERIE · AUSBLICK 2027",
+zgComicTitle:"Wenn Zähne sprechen könnten …",
+zgComicTagline:"Kleine Geschichten mit Biss.",
+zgComicDescription:"Eine animierte 3D-Comicserie, in der Zähne zum Leben erwachen und humorvoll aus ihrem Alltag erzählen. Zahnwissen wird dabei ganz nebenbei vermittelt – sympathisch, generationenübergreifend und ohne erhobenen Zeigefinger.",
+zgComicProduction:"KI-gestützte 3D-Animationen treffen auf individuell gestaltete Sprechblasen, Sounddesign und kreativen Videoschnitt in DaVinci Resolve.",
+zgComicStatus:"Aktuell in der Konzept- und Entwicklungsphase.",
+zgMediaNote:"Konzept- und Produktionsstand: Dezember 2026. Weitere Formate und Videos werden nach und nach ergänzt.",
+
       skip:"Zum Inhalt springen",whatIDo:"What I Do",behind:"Behind the Scenes",beyond:"Beyond Work",
       eyebrow:"Kreativ. Neugierig. Echt.",heroSub:`<span class="hero-skill-list"><span>Webdesign</span><span>E-Learning</span><span>Medienproduktion</span></span><span class="hero-sub-tagline">&amp; ein Leben dazwischen.</span>`,
       heroItalic:"Same Person.<br>Different Passions.",seeWork:"Meine Arbeit entdecken",
@@ -24,6 +32,14 @@
       travel:"Reisen",travelDesc:"Neue Orte. Neue Perspektiven.",concerts:"Konzerte",concertsDesc:"Gute Musik. Gute Menschen."
     },
     en: {
+zgComicLabel:"3D COMIC SERIES · 2027 PREVIEW",
+zgComicTitle:"If teeth could talk …",
+zgComicTagline:"Little stories with bite.",
+zgComicDescription:"An animated 3D comic series in which teeth come to life and share humorous stories from their everyday lives. Dental knowledge is woven naturally into the stories – approachable, for all generations and without preaching.",
+zgComicProduction:"AI-assisted 3D animation meets custom speech bubbles, sound design and creative video editing in DaVinci Resolve.",
+zgComicStatus:"Currently in the concept and development phase.",
+zgMediaNote:"Concept and production status: December 2026. More formats and videos will be added over time.",
+
       skip:"Skip to content",whatIDo:"What I Do",behind:"Behind the Scenes",beyond:"Beyond Work",
       eyebrow:"Creative. Curious. Authentic.",heroSub:`<span class="hero-skill-list"><span>Web Design</span><span>E-Learning</span><span>Media Production</span></span><span class="hero-sub-tagline">&amp; a life in between.</span>`,
       heroItalic:"Same Person.<br>Different Passions.",seeWork:"Explore my work",

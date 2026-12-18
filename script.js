@@ -3,6 +3,9 @@
   "use strict";
   const translations = {
     de: {
+zgWinterDemo:"Winterzauber · umgesetzte Schneeflocken-Challenge",
+zgBrandingTitle:"Saisonales Branding & Gamification",
+zgBrandingDesc:"Saisonale Designvarianten und interaktive Mini-Erlebnisse schaffen neue Entdeckungsmöglichkeiten innerhalb der Webanwendung. Visuelles Branding und Gamification greifen dabei ineinander.",
 mumTag:"FORSCHUNGSPROJEKT · E-LEARNING",
 mumTitle:"MuM-Video<br><strong>Mathematik interaktiv erleben.</strong>",
 mumSub:"Articulate Storyline · Interaktive Lernvideos",
@@ -12,7 +15,7 @@ mumDesc:"Im Rahmen des Forschungsprojekts MuM-Video an der OTH Amberg-Weiden ent
 
 zgGameTitle:"Löwis Zahnabenteuer – Interaktive Spielwelten",
 zgGameTagline:"Zahnwissen spielerisch erleben.",
-zgGameDesc:"Eigenständig entwickelte browserbasierte Spiele verbinden Spielspaß, interaktives Design und digitale Didaktik. Kinder entdecken die Welt der Zahngesundheit auf spielerische Weise – aus Neugier statt aus Pflicht.",
+zgGameDesc:"Gamification und browserbasierte Spielwelten verbinden Spielspaß, interaktives Design und digitale Didaktik. Zahnwissen wird spielerisch erlebbar. Weitere Spiele befinden sich in Entwicklung.",
 zgGameAlt:"Löwis Zahnabenteuer – Jump & Run, Titelillustration",
 zgComicLabel:"3D-COMICSERIE · AUSBLICK 2027",
 zgComicTitle:"Wenn Zähne sprechen könnten …",
@@ -51,6 +54,9 @@ zgMediaNote:"Konzept- und Produktionsstand: Dezember 2026. Weitere Formate und V
       travel:"Reisen",travelDesc:"Neue Orte. Neue Perspektiven.",concerts:"Konzerte",concertsDesc:"Gute Musik. Gute Menschen."
     },
     en: {
+zgWinterDemo:"Winter magic · implemented snowflake challenge",
+zgBrandingTitle:"Seasonal branding & gamification",
+zgBrandingDesc:"Seasonal design variations and interactive mini-experiences create new opportunities for discovery within the web app. Visual branding and gamification work hand in hand.",
 mumTag:"RESEARCH PROJECT · E-LEARNING",
 mumTitle:"MuM-Video<br><strong>Explore mathematics interactively.</strong>",
 mumSub:"Articulate Storyline · Interactive learning videos",
@@ -60,7 +66,7 @@ mumDesc:"An interactive video about variables for mathematics education was crea
 
 zgGameTitle:"Löwi’s Dental Adventures – Interactive Game Worlds",
 zgGameTagline:"Discover dental health through play.",
-zgGameDesc:"Independently developed browser games combine playful experiences, interactive design and digital learning design. Children explore dental health through play – driven by curiosity rather than obligation.",
+zgGameDesc:"Gamification and browser-based game worlds combine play, interactive design and digital learning. Dental health knowledge becomes an interactive experience. Further games are in development.",
 zgGameAlt:"Löwi’s Dental Adventures – Jump & Run cover illustration",
 zgComicLabel:"3D COMIC SERIES · 2027 PREVIEW",
 zgComicTitle:"If teeth could talk …",

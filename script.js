@@ -3,6 +3,13 @@
   "use strict";
   const translations = {
     de: {
+mumTag:"FORSCHUNGSPROJEKT · E-LEARNING",
+mumTitle:"MuM-Video<br><strong>Mathematik interaktiv erleben.</strong>",
+mumSub:"Articulate Storyline · Interaktive Lernvideos",
+mumAction:"Interaktive Arbeitsprobe entdecken ↗",
+mumResearch:"Über das Forschungsprojekt ↗",
+mumDesc:"Im Rahmen des Forschungsprojekts MuM-Video an der OTH Amberg-Weiden entstand ein interaktives Variablenvideo für den Mathematikunterricht. Die Arbeitsprobe zeigt, wie sich Erklärvideos und interaktive Lernangebote verbinden lassen.",
+
 zgComicLabel:"3D-COMICSERIE · AUSBLICK 2027",
 zgComicTitle:"Wenn Zähne sprechen könnten …",
 zgComicTagline:"Kleine Geschichten mit Biss.",
@@ -22,8 +29,8 @@ zgMediaNote:"Konzept- und Produktionsstand: Dezember 2026. Weitere Formate und V
       skip:"Zum Inhalt springen",whatIDo:"What I Do",behind:"Behind the Scenes",beyond:"Beyond Work",
       eyebrow:"Kreativ. Neugierig. Echt.",heroSub:`<span class="hero-skill-list"><span>Webdesign</span><span>E-Learning</span><span>Medienproduktion</span></span><span class="hero-sub-tagline">&amp; ein Leben dazwischen.</span>`,
       heroItalic:"Same Person.<br>Different Passions.",seeWork:"Meine Arbeit entdecken",
-      webDescription:"Moderne Websites & digitale Erlebnisse.",learningDescription:"Interaktive Lerninhalte & digitale Trainings.",
-      mediaTitle:"Medienproduktion",mediaDescription:"Kreative Inhalte für Social Media & Branding.",aboutLabel:"ÜBER MICH",
+      webDescription:"Individuelle Websites & interaktive Webanwendungen.",learningDescription:"Instructional Design, interaktive Lernmedien & digitale Trainings.",
+      mediaTitle:"Medienproduktion",mediaDescription:"Animationen, Erklärvideos, Podcasts & digitaler Content.",aboutLabel:"ÜBER MICH",
       aboutTitle:"Nicht nur ein Job.<br><span>Viele Leidenschaften.</span>",
       aboutBody:"Ich bin Nick – kreativ, neugierig und offen für neue Ideen. Hier zeige ich, woran ich arbeite und was mich antreibt.",
       discoverLife:"Mehr über mich",contactText:"Kreative Projekte. Neue Ideen.<br>Spannende Menschen.<br>Ich freue mich auf den Austausch!",
@@ -40,6 +47,13 @@ zgMediaNote:"Konzept- und Produktionsstand: Dezember 2026. Weitere Formate und V
       travel:"Reisen",travelDesc:"Neue Orte. Neue Perspektiven.",concerts:"Konzerte",concertsDesc:"Gute Musik. Gute Menschen."
     },
     en: {
+mumTag:"RESEARCH PROJECT · E-LEARNING",
+mumTitle:"MuM-Video<br><strong>Explore mathematics interactively.</strong>",
+mumSub:"Articulate Storyline · Interactive learning videos",
+mumAction:"Explore interactive sample ↗",
+mumResearch:"About the research project ↗",
+mumDesc:"An interactive video about variables for mathematics education was created as part of the MuM-Video research project at OTH Amberg-Weiden. The sample illustrates how explainer videos and interactive learning can be combined.",
+
 zgComicLabel:"3D COMIC SERIES · 2027 PREVIEW",
 zgComicTitle:"If teeth could talk …",
 zgComicTagline:"Little stories with bite.",
@@ -59,8 +73,8 @@ zgMediaNote:"Concept and production status: December 2026. More formats and vide
       skip:"Skip to content",whatIDo:"What I Do",behind:"Behind the Scenes",beyond:"Beyond Work",
       eyebrow:"Creative. Curious. Authentic.",heroSub:`<span class="hero-skill-list"><span>Web Design</span><span>E-Learning</span><span>Media Production</span></span><span class="hero-sub-tagline">&amp; a life in between.</span>`,
       heroItalic:"Same Person.<br>Different Passions.",seeWork:"Explore my work",
-      webDescription:"Modern websites & digital experiences.",learningDescription:"Interactive learning content & digital training.",
-      mediaTitle:"Media Production",mediaDescription:"Creative content for social media & branding.",aboutLabel:"ABOUT ME",
+      webDescription:"Custom websites & interactive web applications.",learningDescription:"Instructional design, interactive learning media & digital training.",
+      mediaTitle:"Media Production",mediaDescription:"Animations, explainer videos, podcasts & digital content.",aboutLabel:"ABOUT ME",
       aboutTitle:"More than a job.<br><span>Many passions.</span>",
       aboutBody:"I'm Nick – creative, curious, and always open to new ideas. Here's a glimpse of what I work on and what drives me.",
       discoverLife:"Get to know me",contactText:"Creative projects. New ideas.<br>Interesting people.<br>I'd love to connect!",
@@ -86,6 +100,11 @@ zgMediaNote:"Concept and production status: December 2026. More formats and vide
   function setLanguage(next) {
     lang = next;
     document.documentElement.lang = lang;
+    const seo = {"index": [["Nick Ackermann | E-Learning, Medienproduktion & Webentwicklung", "Instructional Design, interaktive Lernmedien, Webentwicklung und kreative Medienproduktion aus München – von der Idee bis zur Umsetzung."], ["Nick Ackermann | E-Learning, Media Production & Web Development", "Instructional design, interactive learning media, web development and creative media production in Munich."]], "work": [["Projekte & Arbeitsproben | Nick Ackermann – by_nick.life", "Arbeitsproben zu E-Learning, Instructional Design, Webentwicklung und Medienproduktion von Nick Ackermann."], ["Projects & Portfolio | Nick Ackermann – by_nick.life", "Explore projects in e-learning, instructional design, web development and media production by Nick Ackermann."]], "life": [["Beyond Work – Über Nick Ackermann | by_nick.life", "Einblicke in das Leben von Nick Ackermann abseits der Arbeit: Sport, Reisen und Musik."], ["Beyond Work – About Nick Ackermann | by_nick.life", "Meet Nick Ackermann beyond work: fitness, travel and music."]], "zahngefuehl": [["ZAHNGEFÜHL – Digitale Patientenkommunikation | by_nick.life", "Fallstudie zur digitalen Patientenkommunikation: Webanwendung, interaktive Wissensvermittlung, Podcasts und Animationen für eine Zahnarztpraxis."], ["ZAHNGEFÜHL – Digital Patient Communication | by_nick.life", "A digital patient communication case study: web application, interactive learning, podcasts and animations."]], "projektanfrage": [["Projekt starten – Digitale Lösungen entdecken | by_nick.life", "Entdecke digitale Möglichkeiten für dein Unternehmen und entwickle gemeinsam mit Nick Ackermann deine Projektidee. Persönlich und unverbindlich."], ["Start a Project – Explore Digital Solutions | by_nick.life", "Explore digital possibilities for your business and develop your project idea with Nick Ackermann."]]};
+    const route = location.pathname.split("/").filter(Boolean).pop()?.replace(/\.html$/, "") || "index";
+    const pair = seo[route]?.[lang === "en" ? 1 : 0];
+    if(pair){document.title=pair[0];document.querySelector('meta[name="description"]')?.setAttribute("content",pair[1]);}
+
     document.querySelectorAll("[data-i18n]").forEach(el => {
       const key = el.dataset.i18n;
       if (translations[lang][key] !== undefined) el.textContent = translations[lang][key];

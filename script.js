@@ -3,6 +3,12 @@
   "use strict";
   const translations = {
     de: {
+zgStandardLabel:"Standard",
+zgWinterLabel:"Winterzauber",
+zgRootLabel:"2D-ANIMATION · REALISIERT",
+zgRootTitle:"Wurzelkanalbehandlung – Schritt für Schritt erklärt",
+zgRootDesc:"Eine animierte Patientenaufklärung, die komplexe medizinische Abläufe verständlich visualisiert. Fachlich mit der Zahnärztin abgestimmt und audiovisuell umgesetzt.",
+zgMixedStatus:"REALISIERT & AUSBLICK 2027",
 zgWinterDemo:"Winterzauber · umgesetzte Schneeflocken-Challenge",
 zgBrandingTitle:"Saisonales Branding & Gamification",
 zgBrandingDesc:"Saisonale Designvarianten und interaktive Mini-Erlebnisse schaffen neue Entdeckungsmöglichkeiten innerhalb der Webanwendung. Visuelles Branding und Gamification greifen dabei ineinander.",
@@ -54,6 +60,12 @@ zgMediaNote:"Konzept- und Produktionsstand: Dezember 2026. Weitere Formate und V
       travel:"Reisen",travelDesc:"Neue Orte. Neue Perspektiven.",concerts:"Konzerte",concertsDesc:"Gute Musik. Gute Menschen."
     },
     en: {
+zgStandardLabel:"Standard",
+zgWinterLabel:"Winter magic",
+zgRootLabel:"2D ANIMATION · COMPLETED",
+zgRootTitle:"Root canal treatment – explained step by step",
+zgRootDesc:"An animated patient education video that makes complex medical procedures easier to understand. Developed in consultation with the dentist and produced as an audiovisual resource.",
+zgMixedStatus:"COMPLETED & 2027 PREVIEW",
 zgWinterDemo:"Winter magic · implemented snowflake challenge",
 zgBrandingTitle:"Seasonal branding & gamification",
 zgBrandingDesc:"Seasonal design variations and interactive mini-experiences create new opportunities for discovery within the web app. Visual branding and gamification work hand in hand.",

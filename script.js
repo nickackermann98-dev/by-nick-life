@@ -5,6 +5,7 @@
     de: {
 zgStandardLabel:"Standard",
 zgWinterLabel:"Winterzauber",
+zgSilvesterLabel:"Silvester-Special",
 zgRootLabel:"2D-ANIMATION · REALISIERT",
 zgRootTitle:"Wurzelkanalbehandlung – Schritt für Schritt erklärt",
 zgRootDesc:"Eine animierte Patientenaufklärung, die komplexe medizinische Abläufe verständlich visualisiert. Fachlich mit der Zahnärztin abgestimmt und audiovisuell umgesetzt.",
@@ -62,6 +63,7 @@ zgMediaNote:"Konzept- und Produktionsstand: Dezember 2026. Weitere Formate und V
     en: {
 zgStandardLabel:"Standard",
 zgWinterLabel:"Winter magic",
+zgSilvesterLabel:"New Year’s special",
 zgRootLabel:"2D ANIMATION · COMPLETED",
 zgRootTitle:"Root canal treatment – explained step by step",
 zgRootDesc:"An animated patient education video that makes complex medical procedures easier to understand. Developed in consultation with the dentist and produced as an audiovisual resource.",

@@ -21,8 +21,8 @@ mumDesc:"Im Rahmen des Forschungsprojekts MuM-Video an der OTH Amberg-Weiden ent
 
 zgGameTitle:"Löwis Zahnabenteuer – Interaktive Spielwelten",
 zgGameTagline:"Zahnwissen spielerisch erleben.",
-zgGameDesc:"Gamification und browserbasierte Spielwelten verbinden Spielspaß, interaktives Design und digitale Didaktik. Zahnwissen wird spielerisch erlebbar. Weitere Spiele befinden sich in Entwicklung.",
-zgGameAlt:"Löwis Zahnabenteuer – Jump & Run, Titelillustration",
+zgGameDesc:"Gamification und browserbasierte Spielwelten verbinden Spielspaß, interaktives Design und digitale Didaktik. Das Silvester-Special ist seit dem 23. Dezember 2026 live. Weitere Spielwelten sind in Entwicklung.",
+zgGameAlt:"Löwis Zahnabenteuer – Jump & Run im Silvester-Special",
 zgComicLabel:"3D-COMICSERIE · AUSBLICK 2027",
 zgComicTitle:"Wenn Zähne sprechen könnten …",
 zgComicTagline:"Kleine Geschichten mit Biss.",
@@ -78,8 +78,8 @@ mumDesc:"An interactive video about variables for mathematics education was crea
 
 zgGameTitle:"Löwi’s Dental Adventures – Interactive Game Worlds",
 zgGameTagline:"Discover dental health through play.",
-zgGameDesc:"Gamification and browser-based game worlds combine play, interactive design and digital learning. Dental health knowledge becomes an interactive experience. Further games are in development.",
-zgGameAlt:"Löwi’s Dental Adventures – Jump & Run cover illustration",
+zgGameDesc:"Gamification and browser-based game worlds combine play, interactive design and digital learning. The New Year’s special has been live since 23 December 2026. More game worlds are in development.",
+zgGameAlt:"Löwi’s Dental Adventures – New Year’s Jump & Run gameplay",
 zgComicLabel:"3D COMIC SERIES · 2027 PREVIEW",
 zgComicTitle:"If teeth could talk …",
 zgComicTagline:"Little stories with bite.",
